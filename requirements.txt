@@ -1,0 +1,5 @@
+# CertiVault Sentinel - Python dependencies
+# boto3: AWS SDK for S3 report upload with AES256 encryption
+boto3>=1.28.0,<2.0.0
+# Flask: web dashboard and JSON API
+flask>=3.0.0,<4.0.0

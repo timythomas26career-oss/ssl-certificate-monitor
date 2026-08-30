@@ -1,0 +1,13 @@
+# CertiVault Sentinel — Monitored Domains
+# Format: domain [notify_email]
+# Lines starting with # and blank lines are ignored.
+google.com
+github.com
+stackoverflow.com
+python.org
+cloudflare.com
+mozilla.org
+gitlab.com
+bitbucket.org
+chrome.com
+facebook.com
